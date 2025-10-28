@@ -1,0 +1,37 @@
+.navbar-container{
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  background-color: white;
+}
+.icon-button{
+  border: none;
+  background-color: transparent;
+}
+.navbar-links{
+  a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    margin-right: 20px;
+  }
+}
+.search-bar{
+    border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 0px 10px;
+  box-shadow: none;
+  mat-icon{
+    color: rgb(78, 78, 78);
+  }
+}
+.input-search-bar{
+  border: none;
+  padding: 8px 12px;
+  box-shadow: none;
+  background-color: transparent;
+}
+
+mat-icon{
+  color: #e093b7;
+}
